@@ -1,0 +1,6 @@
+{
+  "name": "VeriTrust: AI News Guard",
+  "description": "Premium multi-modal fake news detection app with Google Search grounding, OCR, and real-time verification.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["AI News Verification", "Multilingual OCR", "Speech-to-Text", "Text-to-Speech"]
+}
